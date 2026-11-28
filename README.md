@@ -2,6 +2,7 @@
 
 A desktop Brick Breaker game built with **Java Swing**. Move the paddle to keep the ball in play, break bricks to earn points, and advance through increasingly challenging levels.
 
+## Screenshot
 ![Brick Breaker gameplay](BrickBreakerGame/Screenshots/Screenshot%202026-11-28%20230524.png)
 
 ## Features
