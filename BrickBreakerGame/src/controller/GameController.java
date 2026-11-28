@@ -12,6 +12,12 @@ import model.Brick;
 import model.Paddle;
 import view.GamePanel;
 
+/**
+ * Controls the main gameplay loop of the Brick Breaker game.
+ * Updates ball and paddle movement, handles wall and paddle collisions,
+ * manages lives and scoring, and controls level progression.
+ * Uses a Swing Timer to coordinate game updates and rendering.
+ */
 public class GameController  {
 
 	private Timer timer;
