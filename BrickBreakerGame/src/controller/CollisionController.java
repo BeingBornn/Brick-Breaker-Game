@@ -3,6 +3,12 @@ package controller;
 import model.Ball;
 import model.Brick;
 
+/**
+ * Handles collisions between the ball and bricks.
+ * Detects overlapping objects, destroys hit bricks,
+ * updates the player's score, and reverses the ball's
+ * horizontal or vertical direction based on the collision.
+ */
 public class CollisionController {
 
 	private final Ball ball;
