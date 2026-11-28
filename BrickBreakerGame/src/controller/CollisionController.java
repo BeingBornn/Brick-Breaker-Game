@@ -7,7 +7,7 @@ import model.Brick;
  * Handles collisions between the ball and bricks.
  * Detects overlapping objects, destroys hit bricks,
  * updates the player's score, and reverses the ball's
- * horizontal or vertical direction based on the collision.
+ * determines the ball's bounce direction based on the overlap between objects
  */
 public class CollisionController {
 
