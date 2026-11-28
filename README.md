@@ -65,3 +65,4 @@ BrickBreakerGame/
 - **`model/BrickManager.java`** — Creates and manages the brick grid, calculating each brick's position and score based on its row and column.
 - **`controller/InputHandler.java`** — Handles keyboard input for paddle movement and ball release, tracking held arrow keys to manage direction changes smoothly.
 - **`controller/CollisionController.java`** — Detects ball-brick collisions, destroys hit bricks, updates the score, and determines the ball's bounce direction based on the overlap between objects.
+- **`controller/GameController.java`** — Manages the main game loop using a Swing Timer, coordinates movement and collisions, tracks lives and scores, and handles ball release, game over, and level progression.
