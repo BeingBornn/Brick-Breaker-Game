@@ -4,7 +4,7 @@ A desktop Brick Breaker game built with **Java Swing**. Move the paddle to keep 
 
 ## Screenshot
 
-![Brick Breaker gameplay](screenshots/gameplay.png)
+![Brick Breaker gameplay](BrickBreakerGame/Screenshots/Screenshot%202026-11-28%20230524.png)
 
 ## Features
 
