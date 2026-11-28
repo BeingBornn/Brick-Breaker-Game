@@ -5,9 +5,9 @@ import model.Brick;
 
 public class CollisionController {
 
-	private Ball ball;
-	private Brick[][] bricks;
-	private GameController controller;
+	private final Ball ball;
+	private final Brick[][] bricks;
+	private final GameController controller;
 	
 	public CollisionController(Brick[][] bricks, Ball ball, GameController controller) {
 		this.ball = ball;
@@ -31,7 +31,6 @@ public class CollisionController {
 				if(collisionX && collisionY) {
 					brick.setBrickExist(false);
 					controller.addScore(brick.getScore());
-					System.out.println("Brick hit! Score: " + brick.getScore());
 					// Ball sides
 					int ballLeft = ball.getX();
 					int ballRight = ball.getX() + Ball.BALL_SIZE;
