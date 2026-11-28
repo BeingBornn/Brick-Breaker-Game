@@ -28,7 +28,7 @@ public class GameController  {
 		this.ball = ball;
 		this.panel = panel;
 		this.paddle = paddle;
-	    this.lives = 3; // <-- ADD THIS here
+	    this.lives = 3;
 	    this.score = 0;
 	    this.level = 1;
 		this.collisionController = new CollisionController(panel.getBrickManager().getBricks(), ball, this);
@@ -53,10 +53,13 @@ public class GameController  {
 				}
 				
 				paddle.move();
-				bounce();
-				paddleBounce();
-				collisionController.brickBreaker();
 				
+				if(!ballAttachedToPaddle){
+					bounce();
+					paddleBounce();
+					collisionController.brickBreaker();
+				}
+
 				if (allBricksBroken()) {
 				    nextLevel();
 				}
@@ -204,7 +207,6 @@ public class GameController  {
 	}
 
 	public int getLives() {
-		// TODO Auto-generated method stub
 		 return lives;
 	}
 	public void setLives(int lives) {
